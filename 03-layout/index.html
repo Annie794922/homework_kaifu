@@ -32,11 +32,11 @@
         <h1>蜜月林檎<span>RINGO AME ATELIER</span></h1>
       </div>
       <nav class="navbar">
-        <a class="link active" href="">品牌物語<br />Story</a>
-        <a class="link" href="">職人手作<br />Craft</a>
-        <a class="link" href="">經典菜單<br />Menu</a>
-        <a class="link" href="">祭典回憶<br />Memories</a>
-        <a class="link" href="">店舖資訊<br />Shop</a>
+        <a class="link active" href="#story">品牌物語<br />Story</a>
+        <a class="link" href="#craft">職人手作<br />Craft</a>
+        <a class="link" href="#menu">經典菜單<br />Menu</a>
+        <a class="link" href="#memory">祭典回憶<br />Memories</a>
+        <a class="link" href="#shop">店舖資訊<br />Shop</a>
       </nav>
       <div class="right-side">
         <div class="order-button">預約訂購<br />Order</div>
@@ -52,7 +52,8 @@
     <div class="sale-mark">即日發售</div>
   </div>
 
-  <section class="story-section container-layout">
+  <div style="height: 100vh">
+  <section id="story" class="story-section container-layout">
     <h2 class="title"><i class="fa-solid fa-circle"></i>品牌物語 Story</h2>
     <div class="content">
       <div class="background-image">
@@ -107,7 +108,7 @@
     </div>
   </section>
 
-  <section class="craft-section container-layout">
+  <section id="craft" class="craft-section container-layout">
     <h2 class="title"><i class="fa-solid fa-circle"></i>職人手作 Craft</h2>
 
     <div class="section-header">
@@ -170,7 +171,7 @@
             <i class="fa-solid fa-book-open"></i>
           </div>
           <div class="link">
-            <a href="">
+            <a href="#">
               夏日祭典見聞
               <i class="fa-solid fa-arrow-right-long"></i>
             </a>
@@ -180,7 +181,7 @@
   </section>
 
   <div class="menu-background full-layout">
-    <section class="menu-section container-layout">
+    <section id="menu" class="menu-section container-layout">
       <h2 class="title"><i class="fa-solid fa-circle"></i>經典菜單 Menu</h2>
       <div class="section-header">
         <h3>四季限定品鑑 — 經典與創新的蘋果糖巡禮</h3>
@@ -311,7 +312,7 @@
   </div>
 
   <div class="full-layout memory-background">
-    <section class="memory-section container-layout">
+    <section id="memory" class="memory-section container-layout">
       <div class="header-tag">
         <div>
           SUMMER FESTIVAL MEMORIES
@@ -368,9 +369,9 @@
   </div>
 
   <div class="full-layout">
-    <section class="shop-section container-layout">
+    <section id="shop" class="shop-section container-layout">
       <div class="left-side">
-        <h2 class="title"><i class="fa-solid fa-circle"></i>店鋪資訊 Shop</h2>
+        <h2 class="title"><i class="fa-solid fa-circle"></i>店舖資訊 Shop</h2>
         <div class="section-header">
           <h3>現裹現切・品味最佳 30 分鐘的琉璃酥脆瞬間</h3>
           <div class="description">
@@ -393,6 +394,88 @@
         <input type="button" value="查看即時庫存狀況">
       </div>
     </section>
+  </div>
+
+  <div class="footer-background full-layout">
+    <section class="footer-section container-layout">
+      <div class="top">
+        <div class="list-container">
+          <h4 class="item-title">
+            <div class="logo">
+              <img src="./images/candy-apple-logo.svg" alt="website logo" title="蘋果糖商標">
+            </div>
+            <div class="website-name">蜜月林檎</div>
+          </h4>
+          <p>厳選青森特選林檎與職人手工飴細工，將日本祭典屋台的純真暖意，凝鍊為舌尖上的晶瑩藝術。</p>
+          <div class="features">
+            <div class="tab">青森直送</div>
+            <div class="tab">手作飴細工</div>
+          </div>
+        </div>
+        <div class="list-container">
+          <h4 class="item-title">探索章節</h4>
+          <ul>
+            <li>
+              <a href="#story">品牌物語・Story</a>
+            </li>
+            <li>
+              <a href="#craft">職人技藝・Craftsmanship</a>
+            </li>
+            <li>
+              <a href="#menu">旬菓品目・Seasonal Menu</a>
+            </li>
+            <li>
+              <a href="#memory">緣日祭典・Memories</a>
+            </li>
+            <li>
+              <a href="#shop">工坊據點・Atelier Locations</a>
+            </li>
+          </ul>
+        </div>
+        <div class="list-container">
+          <h4 class="item-title">工坊資訊</h4>
+          <ul>
+            <li>
+              <!-- icon -->
+              <i class="fa-solid fa-location-dot"></i>
+              東京都目黒区青葉台 1-12-8 蜜月林檎 本店
+            </li>
+            <li>
+              <!-- icon -->
+              <i class="fa-regular fa-clock"></i>
+              火曜日 — 日曜日 11:30 - 19:30
+              <span class="remark">（月曜日定休 / 完売次第終了）</span>
+            </li>
+            <li>
+              <!-- icon -->
+              <i class="fa-solid fa-phone"></i>
+              03-6455-8921
+            </li>
+          </ul>
+          <!-- content -->
+        </div>
+        <div class="list-container">
+          <h4 class="item-title">旬のお便り</h4>
+          <p>訂閱蜜月通訊，第一時間獲取產地直送旬果發表與限定口味發售通知。</p>
+          <div class="input-container">
+            <input type="text">
+            <input type="submit" value="登錄">
+          </div>
+          <span class="remark">我們尊重您的隱私，隨時可取消訂閱。</span>
+        </div>
+      </div>
+      <div class="bottom">
+        <div class="copyright">
+          © 2025 蜜月林檎 Ringo Ame Atelier. All rights reserved.
+        </div>
+        <div class="laws">
+          <a href="#">隱私權政策</a>
+          <a href="#">服務條款</a>
+          <a href="#">特定商取引法</a>
+        </div>
+      </div>
+      </section>
+    </div>
   </div>
 
 </body>
