@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bear</title>
+    <style>
+      .container {
+        width: 100vw;
+        height: 100vh;
+      }
+
+      .face {
+        width: 350px;
+        height: 350px;
+        background-color: black;
+        border-radius: 50%;
+        margin: 20px auto;
+        position: relative;
+      }
+
+      .ear {
+        width: 50px;
+        height: 50px;
+        background-color: white;
+        border: 6px solid black;
+        border-radius: 50%;
+        box-sizing: border-box;
+        position: absolute;
+        top: 0;
+      }
+
+      .left-ear {
+        left: 30px;
+      }
+
+      .right-ear {
+        right: 30px;
+      }
+
+      .eye {
+        width: 70px;
+        height: 70px;
+        background-color: black;
+        border: 10px solid white;
+        border-radius: 50%;
+        box-sizing: border-box;
+        position: absolute;
+        top: 23%;
+      }
+
+      .left-eye {
+        left: 20%;
+      }
+
+      .right-eye {
+        right: 20%;
+      }
+
+      .nose-and-mouth {
+        width: 140px;
+        height: 80px;
+        background-color: white;
+        border-radius: 50%;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+      }
+
+      .nose {
+        width: 27px;
+        height: 15px;
+        background-color: black;
+        border-radius: 50%;
+        position: absolute;
+        top: 8px;
+        right: 50%;
+        transform: translateX(50%);
+      }
+
+      .mouth {
+        width: 70px;
+        height: 23px;
+        background-color: black;
+        border-radius: 50%;
+        position: absolute;
+        bottom: 13px;
+        right: 50%;
+        transform: translateX(50%);
+      }
+
+      .blush {
+        width: 80px;
+        height: 80px;
+        background-color: red;
+        border-radius: 50%;
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+      }
+
+      .left-blush {
+        left: -17px;
+      }
+
+      .right-blush {
+        right: -17px;
+      }
+
+      .chest-hair {
+        width: 35px;
+        height: 42px;
+        background-color: white;
+        position: absolute;
+        bottom: 15%;
+      }
+
+      .left-hair {
+        left: 50%;
+        transform: translateX(-120%) skew(50deg); /* 負值向右上方傾斜，正值向左上方傾斜 */
+      }
+
+      .right-hair {
+        right: 50%;
+        transform: translateX(120%) skew(-50deg); /* 負值向右上方傾斜，正值向左上方傾斜 */
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="face">
+        <div class="ear left-ear"></div>
+        <div class="ear right-ear"></div>
+        <div class="eye left-eye"></div>
+        <div class="eye right-eye"></div>
+        <div class="nose-and-mouth">
+          <div class="nose"></div>
+          <div class="mouth"></div>
+        </div>
+        <div class="blush left-blush"></div>
+        <div class="blush right-blush"></div>
+        <div class="chest-hair left-hair"></div>
+        <div class="chest-hair right-hair"></div>
+      </div>
+    </div>
+  </body>
+</html>
