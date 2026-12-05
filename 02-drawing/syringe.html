@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Syringe</title>
+    <style>
+      body {
+        width: 100vw;
+        height: 100vh;
+      }
+
+      .container {
+        width: 700px;
+        height: 800px;
+        margin: 20px auto;
+        position: relative;
+      }
+
+      .syringe {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+      }
+
+      .button {
+        width: 35px;
+        height: 90px;
+        border: 1px solid gray;
+        box-sizing: border-box;
+        background: linear-gradient(to bottom, white 20%, #ababab 65%, white);
+      }
+
+      .pillar {
+        width: 50px;
+        height: 65px;
+        border: 1px solid gray;
+        box-sizing: border-box;
+        background: linear-gradient(to bottom, white 20%, #ababab 71%, white);
+      }
+
+      .body {
+        width: 400px;
+        height: 90px;
+        border: 1px solid gray;
+        box-sizing: border-box;
+        position: relative;
+        display: flex;
+      }
+
+      .word {
+        color: gray;
+        font-size: 14px;
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        margin-left: 3px;
+      }
+
+      .button-bottom {
+        width: 35px;
+        height: 90px;
+        background-color: black;
+        position: absolute;
+        left: 50%;
+        top: 0;
+        transform: translateX(-50%);
+      }
+
+      .empty {
+        width: 182.5px;
+        height: 100%;
+        display: flex;
+        justify-content: space-between;
+        background: linear-gradient(to bottom, white 20%, #ababab 65%, white);
+      }
+
+      .liquid {
+        width: 182.5px;
+        height: 100%;
+        background-color: lightyellow;
+        position: absolute;
+        right: 0;
+        display: flex;
+        justify-content: space-between;
+        background: linear-gradient(
+          to bottom,
+          #f2eca5 20%,
+          #ada976 65%,
+          #f2eca5
+        );
+      }
+
+      .scale {
+        width: 12px;
+        height: 8px;
+        border-right: 1px solid gray;
+        box-sizing: border-box;
+      }
+
+      .needle {
+        width: 100px;
+        height: 2px;
+        background-color: gray;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="syringe">
+        <div class="button"></div>
+        <div class="pillar"></div>
+        <div class="body">
+          <div class="word">Made in Taiwan</div>
+          <div class="button-bottom"></div>
+          <div class="empty">
+            <div class="scale"></div>
+            <div class="scale"></div>
+            <div class="scale"></div>
+            <div class="scale"></div>
+            <div class="scale"></div>
+            <div class="scale"></div>
+            <div class="scale"></div>
+            <div class="scale"></div>
+            <div class="scale"></div>
+            <div class="scale"></div>
+          </div>
+          <div class="liquid">
+            <div class="scale"></div>
+            <div class="scale"></div>
+            <div class="scale"></div>
+            <div class="scale"></div>
+            <div class="scale"></div>
+            <div class="scale"></div>
+            <div class="scale"></div>
+            <div class="scale"></div>
+            <div class="scale"></div>
+            <div class="scale"></div>
+          </div>
+        </div>
+        <div class="pillar"></div>
+        <div class="needle"></div>
+      </div>
+    </div>
+  </body>
+</html>
