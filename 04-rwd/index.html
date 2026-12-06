@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        width: 100vw;
+        height: 100vh;
+      }
+
+      .container {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+      }
+
+      .main {
+        width: 270px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+
+        .center-image {
+          width: 200px;
+          height: 200px;
+
+          img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+          }
+        }
+
+        .course {
+          h1,
+          p {
+            margin: 0;
+            text-align: center;
+          }
+
+          h1 {
+            font-size: 25px;
+          }
+
+          .subtitle {
+            font-size: 20px;
+            font-weight: bold;
+          }
+
+          .description {
+            font-size: 14px;
+          }
+        }
+      }
+
+      .skill-img {
+        width: 150px;
+        height: 150px;
+        position: absolute;
+
+        img {
+          width: 100%;
+          height: 100%;
+          object-fit: contain;
+        }
+      }
+
+      .html {
+        left: 8%;
+        top: 8%;
+      }
+
+      .css {
+        left: 28%;
+        top: 4%;
+      }
+
+      .js {
+        left: 12%;
+        top: 35%;
+      }
+
+      .jq {
+        left: 26%;
+        top: 58%;
+      }
+
+      .bootstrap {
+        right: 22%;
+        top: 3%;
+      }
+
+      .sass {
+        right: 7%;
+        top: 27%;
+      }
+
+      .vue {
+        right: 17%;
+        top: 52%;
+      }
+
+      .name {
+        font-size: 20px;
+        font-weight: bold;
+        text-align: center;
+      }
+
+      .common-line {
+        height: 2px;
+        background-color: #d5d8dd;
+        position: absolute;
+      }
+
+      .html-line {
+        width: 360px;
+        transform: rotate(18deg);
+        left: 17%;
+        top: 35%;
+      }
+
+      .css-line {
+        width: 130px;
+        transform: rotate(45deg);
+        left: 36%;
+        top: 27%;
+      }
+
+      .js-line {
+        width: 275px;
+        transform: rotate(-7deg);
+        left: 22%;
+        top: 48%;
+      }
+
+      .jq-line {
+        width: 115px;
+        transform: rotate(-28deg);
+        left: 35%;
+        top: 55%;
+      }
+
+      .bootstrap-line {
+        width: 180px;
+        transform: rotate(-35deg);
+        right: 32%;
+        top: 28%;
+      }
+
+      .sass-line {
+        width: 325px;
+        transform: rotate(-10deg);
+        right: 19%;
+        top: 42%;
+      }
+
+      .vue-line {
+        width: 210px;
+        transform: rotate(23deg);
+        right: 28%;
+        top: 58%;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="main">
+        <div class="center-image">
+          <img src="./images/wda.png" alt="WDA" />
+        </div>
+        <div class="course">
+          <h1>泰山職訓局</h1>
+          <p class="subtitle">從零開始的網頁設計課程</p>
+          <p class="description">轉職網頁開發人員 掌握就業必備職能</p>
+          <p class="description">由淺入深學習技術 強化職場的競爭力</p>
+        </div>
+      </div>
+      <div class="skill-img html">
+        <img src="./images/html.png" alt="" />
+        <p class="name">Html</p>
+      </div>
+      <div class="common-line html-line"></div>
+      <div class="skill-img css">
+        <img src="./images/css.png" alt="" />
+        <p class="name">CSS3</p>
+      </div>
+      <div class="common-line css-line"></div>
+      <div class="skill-img js">
+        <img src="./images/js.png" alt="" />
+        <p class="name">JavaScript</p>
+      </div>
+      <div class="common-line js-line"></div>
+      <div class="skill-img jq">
+        <img src="./images/jq.png" alt="" />
+        <p class="name">jQuery</p>
+      </div>
+      <div class="common-line jq-line"></div>
+      <div class="skill-img bootstrap">
+        <img src="./images/bs.png" alt="" />
+        <p class="name">Bootstrap</p>
+      </div>
+      <div class="common-line bootstrap-line"></div>
+      <div class="skill-img sass">
+        <img src="./images/sass.png" alt="" />
+        <p class="name">Sass</p>
+      </div>
+      <div class="common-line sass-line"></div>
+      <div class="skill-img vue">
+        <img src="./images/vue.png" alt="" />
+        <p class="name">Vue.js</p>
+      </div>
+      <div class="common-line vue-line"></div>
+    </div>
+  </body>
+</html>
